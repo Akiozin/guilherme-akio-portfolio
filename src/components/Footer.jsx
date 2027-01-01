@@ -3,7 +3,7 @@ import { Github, Linkedin, Mail } from 'lucide-react'
 
 const SOCIALS = [
   { icon: Github, label: 'GitHub', href: 'https://github.com/Akiozin' },
-  { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/guilherme-akio-ishihara-830a21267/' },
+  { icon: Linkedin, label: 'LinkedIn', href: 'https://www.linkedin.com/in/guilherme-akio-ishihara/' },
   { icon: Mail, label: 'E-mail', href: 'mailto:guilhermeakio28@gmail.com' },
 ]
 
