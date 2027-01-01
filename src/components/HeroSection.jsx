@@ -76,10 +76,10 @@ export default function HeroSection() {
           transition={{ duration: 0.7, delay: 1.1 }}
           className="mt-8 text-ink-400 text-base sm:text-lg max-w-xl mx-auto font-body"
         >
-          Estudante de {' '} 
+          Desenvolvedor back-end Java. Concluí o curso de{' '} 
           <span className="font-mono text-ink-50">Engenharia de Software</span>{' '}
-          na FIAP, com experiência profissional em suporte e desenvolvimento de 
-          sistemas. Trabalho principalmente com Java, VRaptor e SQL, enquanto desenvolvo projetos acadêmicos 
+          na FIAP e tenho experiência profissional em suporte e desenvolvimento de 
+          sistemas. Trabalho principalmente com Java, VRaptor e SQL, enquanto desenvolvo projetos 
           pessoais com tecnologias como {' '}
           <span className="font-mono text-ink-50">Spring Boot, Python, JavaScript e React.</span>
         </motion.p>
