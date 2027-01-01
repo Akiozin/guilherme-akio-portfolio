@@ -39,7 +39,7 @@ export default function AboutSection() {
           </h2>
           <div className="space-y-4 text-ink-400 leading-relaxed font-body">
             <p>
-              Sou estudante de Engenharia de Software na FIAP e atuo profissionalmente com{' '}
+              Concluí o curso de Engenharia de Software na FIAP e atuo profissionalmente com{' '}
               <span className="font-mono text-ink-50">Suporte e Desenvolvimento</span>{' '}
               em uma empresa de soluções para ponto de venda (PDV).
             </p>
