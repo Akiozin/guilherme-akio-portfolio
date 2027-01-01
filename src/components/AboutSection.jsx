@@ -39,18 +39,18 @@ export default function AboutSection() {
           </h2>
           <div className="space-y-4 text-ink-400 leading-relaxed font-body">
             <p>
-              Concluí o curso de Engenharia de Software na FIAP e atuo profissionalmente com{' '}
+              Concluí o curso de Engenharia de Software na FIAP e trabalhei com{' '}
               <span className="font-mono text-ink-50">Suporte e Desenvolvimento</span>{' '}
               em uma empresa de soluções para ponto de venda (PDV).
             </p>
             <p>
-             No dia a dia, trabalho principalmente com{' '}
+             No dia a dia, trabalhei principalmente com{' '}
              <span className="font-mono text-ink-50">Java, VRaptor e SQL</span>,
              atuando na manutenção, evolução e 
              desenvolvimento de sistemas, além do suporte às demandas relacionadas às aplicações.
             </p>
             <p>
-              Paralelamente à experiência profissional, continuo aprimorando meus conhecimentos em {' '}
+              Hoje, continuo aprimorando meus conhecimentos em {' '}
               <span className="font-mono text-ink-50">desenvolvimento de software</span>{' '}
                e explorando tecnologias como Spring Boot, Python, JavaScript e React por meio de projetos 
               acadêmicos e pessoais.
