@@ -13,7 +13,7 @@ const MILESTONES = [
     icon: Briefcase,
     title: 'ITM Channel Marketing',
     org: 'Suporte e Desenvolvimento',
-    period: '2025 - Atual',
+    period: '2025 — 2026',
     tags: ['Java', 'VRaptor', 'SQL'],
   },
   {
