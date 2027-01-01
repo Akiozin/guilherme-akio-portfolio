@@ -79,7 +79,7 @@ export default function HeroSection() {
           Desenvolvedor back-end Java. Concluí o curso de{' '} 
           <span className="font-mono text-ink-50">Engenharia de Software</span>{' '}
           na FIAP e tenho experiência profissional em suporte e desenvolvimento de 
-          sistemas. Trabalho principalmente com Java, VRaptor e SQL, enquanto desenvolvo projetos 
+          sistemas. Trabalhei principalmente com Java, VRaptor e SQL, e desenvolvo projetos 
           pessoais com tecnologias como {' '}
           <span className="font-mono text-ink-50">Spring Boot, Python, JavaScript e React.</span>
         </motion.p>
